@@ -1,0 +1,46 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+# IntelliJ
+.idea/
+*.iml
+
+# Gradle
+.gradle/
+build/
+app/build/
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# MacOS
+.DS_Store
+
+# Log files
+*.log
+
+# Keystore files (do not commit your release keystore!)
+*.jks
+*.keystore
+
+# Android Studio Navigation Editor temp files
+.navigation/
+
+# Misc
+*.apk
+*.ap_
+captures/
+.externalNativeBuild
+.cxx
